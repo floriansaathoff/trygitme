@@ -1,0 +1,33 @@
+{{
+  "name": "ctf-writeup-builder",
+  "version": "1.0.0",
+  "description": "Modern CTF Writeup Builder with Themes and i18n",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^14.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "typescript": "^5.3.0",
+    "tailwindcss": "^3.3.0",
+    "framer-motion": "^10.16.0",
+    "zustand": "^4.4.0",
+    "react-markdown": "^9.0.0",
+    "i18next": "^23.7.0",
+    "react-i18next": "^13.5.0",
+    "lucide-react": "^0.294.0",
+    "clsx": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "autoprefixer": "^10.4.0",
+    "postcss": "^8.4.0"
+  }
+}
+export default config;
