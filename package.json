@@ -1,4 +1,4 @@
-{{
+{
   "name": "ctf-writeup-builder",
   "version": "1.0.0",
   "description": "Modern CTF Writeup Builder with Themes and i18n",
@@ -30,4 +30,3 @@
     "postcss": "^8.4.0"
   }
 }
-export default config;
